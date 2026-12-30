@@ -15,7 +15,7 @@ A mano: descarga `prisma.zip` de la última versión, saca todo a una carpeta y 
 1. En «Ajustes» se abre el motor: instala ahí las claves de tu consola y añade la carpeta de tus juegos.
 2. Cierra los ajustes. Tus juegos salen en la ventana; un clic y a jugar.
 
-Usa los mismos datos que Eden (`%APPDATA%\eden`), así que si ya lo tenías, tus partidas y ajustes están ahí. No abras Eden mientras juegas con Prisma: los dos escribirían en la misma partida.
+Tiene su propia carpeta de datos (`%APPDATA%\prisma`). La primera vez que lo abres copia lo que tuvieras en Eden (claves, partidas y ajustes); Eden se queda como estaba y desde ahí cada uno va por su lado. Si algún juego comparte partida con otro emulador, no abras los dos a la vez.
 
 ## Código y licencia
 
